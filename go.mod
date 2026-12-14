@@ -11,5 +11,5 @@ require (
 	github.com/bits-and-blooms/bitset v1.30.0 // indirect
 	github.com/consensys/gnark-crypto v0.22.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 )
