@@ -1,0 +1,173 @@
+{
+  "schema_version": 2,
+  "entries": [
+    {
+      "rule_id": "numcpu-parallelism",
+      "path": "facade_methods_test.go",
+      "message_key": "numcpu-parallelism",
+      "source_fingerprint": "4b27b7c90d60135bc1097a6b94dfdabeadc92f81817f9a45de1891a2089541f9",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/authstate/aggregate_queries.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "17744264a41aa517895dc90457ca7dde42e0c3743eb97109f01e39f0d6a8647f",
+      "count": 1
+    },
+    {
+      "rule_id": "numcpu-parallelism",
+      "path": "internal/authstate/aggregate_queries_test.go",
+      "message_key": "numcpu-parallelism",
+      "source_fingerprint": "a1961870f5f068134a7dec1f0570580928b420a8ec101723106707c5119beb4a",
+      "count": 1
+    },
+    {
+      "rule_id": "discarded-error",
+      "path": "internal/authstate/proof_engine.go",
+      "message_key": "discarded-error",
+      "source_fingerprint": "293b3a8a19ac0a729679f7e088792598c4c5fc2ef702662735f2877f76fd4f82",
+      "count": 1
+    },
+    {
+      "rule_id": "discarded-error",
+      "path": "internal/authstate/proof_engine.go",
+      "message_key": "discarded-error",
+      "source_fingerprint": "37d0e9e6674b6cb97eb83e2e9b29a52918ff298387c989c9ff232fc7a0e71bc1",
+      "count": 1
+    },
+    {
+      "rule_id": "discarded-error",
+      "path": "internal/authstate/proof_engine.go",
+      "message_key": "discarded-error",
+      "source_fingerprint": "43b05513c66d03cc732343bdfa824a8bbde1dee07a79e02e25fb20eee6dc163e",
+      "count": 2
+    },
+    {
+      "rule_id": "discarded-error",
+      "path": "internal/authstate/proof_engine.go",
+      "message_key": "discarded-error",
+      "source_fingerprint": "46a0cf990e1f32c6e8685ed502613e45cd2529d916d58e11c7afd7c2358deb7f",
+      "count": 1
+    },
+    {
+      "rule_id": "discarded-error",
+      "path": "internal/authstate/proof_engine.go",
+      "message_key": "discarded-error",
+      "source_fingerprint": "4afd89071214c80f6717d2a568a76c1ac9e0f07c8556c5cca10befcf4a0cf462",
+      "count": 1
+    },
+    {
+      "rule_id": "discarded-error",
+      "path": "internal/authstate/proof_engine.go",
+      "message_key": "discarded-error",
+      "source_fingerprint": "4c58ed1b92b1ec0808d28281199bc1b80d31dc3737bbe3ca48ad4ed9737f40d5",
+      "count": 1
+    },
+    {
+      "rule_id": "discarded-error",
+      "path": "internal/authstate/proof_engine.go",
+      "message_key": "discarded-error",
+      "source_fingerprint": "782c6e83433322ea324ca5f418d37d636e5cac8b3faff22493ba84ee74240691",
+      "count": 1
+    },
+    {
+      "rule_id": "discarded-error",
+      "path": "internal/authstate/proof_engine.go",
+      "message_key": "discarded-error",
+      "source_fingerprint": "95283caf260fa668f37098fb47f41920f84d135ccf984587af0af8226df5daa6",
+      "count": 1
+    },
+    {
+      "rule_id": "discarded-error",
+      "path": "internal/authstate/proof_engine.go",
+      "message_key": "discarded-error",
+      "source_fingerprint": "cb59f2d5e35a751462c632172cb397f5bcf8d21484450e4c11fa4e667e4f25aa",
+      "count": 1
+    },
+    {
+      "rule_id": "discarded-error",
+      "path": "internal/authstate/proof_engine.go",
+      "message_key": "discarded-error",
+      "source_fingerprint": "f34be05bfda332d3674ed722498fa8dc4080282e0b947447bf7485fee6e517f3",
+      "count": 1
+    },
+    {
+      "rule_id": "discarded-error",
+      "path": "internal/authstate/proof_engine.go",
+      "message_key": "discarded-error",
+      "source_fingerprint": "fad11258973bc9a05b4b9609357d6fa05016230460817083986479cfdbbe14d3",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/authstate/proof_material.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "6e1dcde6df7686f0fdb7b95d164e8fc0678600c2cd4aa7be17a6af14c1651988",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/authstate/stateless_update.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "ea2aee6c5492405c19b3371dcdb764cf6f5614809e6183b8a8ddddfd07a6069e",
+      "count": 1
+    },
+    {
+      "rule_id": "numcpu-parallelism",
+      "path": "internal/backend/aggregate_opening_test.go",
+      "message_key": "numcpu-parallelism",
+      "source_fingerprint": "aa40e667dcd42fad03c12ae0c7b408981d02f0d25abc49e391e15b6961952de5",
+      "count": 1
+    },
+    {
+      "rule_id": "numcpu-parallelism",
+      "path": "proof_test.go",
+      "message_key": "numcpu-parallelism",
+      "source_fingerprint": "24bca772c115c660dd97b004855ef1f8958fe5ed53921716aef1a0687fa1ace2",
+      "count": 1
+    },
+    {
+      "rule_id": "callee-drops-context",
+      "path": "snapshot_encoding.go",
+      "message_key": "callee-drops-context",
+      "source_fingerprint": "9132dcab6cf8b3ffc58760c2abc64ffc21b35be4c8ad6c5d12164cbc6a6d0085",
+      "count": 1
+    },
+    {
+      "rule_id": "callee-drops-context",
+      "path": "snapshot_encoding.go",
+      "message_key": "callee-drops-context",
+      "source_fingerprint": "ea684dc49e890b9f18009cc080cc4291ae609adc14d9b634bbfe4cf6ac665afd",
+      "count": 1
+    },
+    {
+      "rule_id": "callee-drops-context",
+      "path": "storage.go",
+      "message_key": "callee-drops-context",
+      "source_fingerprint": "11b17372d8b8cc40da4cb18906843a72e645287e4057e70830599bfb9bf22c51",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "storage.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "35ba70591dae8c0112f5d156f633f8a0cc3842c550cd1d6bd7819b164b097f6b",
+      "count": 1
+    },
+    {
+      "rule_id": "callee-drops-context",
+      "path": "storage_read.go",
+      "message_key": "callee-drops-context",
+      "source_fingerprint": "c22c57b461f253547c8bd3b2db0f441b94acec76be24efb710c5c076c55b6192",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "storage_read.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "693a3dd9223b332bc4e283eac8787aaeb252f49b81776826f1016ff4e03a42a3",
+      "count": 1
+    }
+  ]
+}
