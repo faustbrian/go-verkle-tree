@@ -9,6 +9,13 @@
       "count": 1
     },
     {
+      "rule_id": "context/no-stored-context",
+      "path": "internal/authstate/aggregate_queries.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "e9701ec24142cf93c955255367507ad3df74c2f27b48e74fdf3c3ab1cb49adee",
+      "count": 1
+    },
+    {
       "rule_id": "missing-enum-switch-case",
       "path": "internal/authstate/aggregate_queries.go",
       "message_key": "missing-cases",
@@ -121,10 +128,52 @@
       "count": 1
     },
     {
+      "rule_id": "context/no-stored-context",
+      "path": "internal/committedtree/aggregate_queries.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "0f773542581cbea7ed85076685d272145acbc7e967ffac36e8f00a09fd0b3c51",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-stored-context",
+      "path": "internal/committedtree/tree.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "2b3e18a0b52640579d19d30c38ca6483582d51312c8039afccf35e5effdb472e",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-stored-context",
+      "path": "internal/committedtree/tree.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "33144d0a2fdb409600e95c4b81c93b7d51677d03466dd5c4a6da4c3aebeb6868",
+      "count": 1
+    },
+    {
       "rule_id": "numcpu-parallelism",
       "path": "proof_test.go",
       "message_key": "numcpu-parallelism",
       "source_fingerprint": "24bca772c115c660dd97b004855ef1f8958fe5ed53921716aef1a0687fa1ace2",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "snapshot.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "0b87c2c046a76a406d52bf2fe11f3526d90e46b5ef28dfc9e46bba5d30abbbd5",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "snapshot.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "a3a27d2d143490942ba1ca523bd14660850bbb2e272b466146de9d70fdce1afe",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "snapshot.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "b072b8694f92eecdca4826130166e5f64d5eae2ebd229f820cc783fdc8da5923",
       "count": 1
     },
     {
