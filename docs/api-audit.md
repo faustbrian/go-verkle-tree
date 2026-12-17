@@ -7,7 +7,8 @@
 This audit covers the complete exported surface of package
 `github.com/faustbrian/go-verkle-tree` as represented by
 `api/baseline.txt` with SHA-256
-`d81bd44905c845176d48fa477de54b30fadeffb115f9084d41b81a79a5bbb5c6`.
+`d81bd44905c845176d48fa477de54b30fadeffb115f9084d41b81a79a5bbb5c6`, as
+retained in commit `36fbe753f44163aa86c280a8f51a22e442c9180d`.
 It reviews semantics, ownership, error classification, concurrency, resource
 cost, and caveats. Every exported field has an inline Go documentation comment;
 the tables below cover every exported type, constant, variable, function, and
@@ -15,7 +16,7 @@ method, including the methods re-exported by the immutable `Profile` alias.
 
 This is an audit of the stable v1 API, not an external cryptographic audit or
 production-suitability claim. Any exported API change invalidates this audit
-until the API baseline checksum and this report are refreshed together.
+until this report is refreshed against the changed API.
 
 ## Cross-cutting contract
 

@@ -1,6 +1,6 @@
 # Documentation
 
-[Repository entry](../README.md) · [Versioned ecosystem](https://github.com/faustbrian/go-library-tools/blob/v1.4.0/docs/ecosystem/README.md)
+[Repository entry](../README.md)
 
 `go-verkle-tree` exposes one stable-v1 public package, imported with the
 default identifier `verkletree`, and requires Go 1.27.0. It implements only
@@ -64,7 +64,6 @@ production-suitability, constant-time, or complete side-channel claim.
 - [Package map](package-map.md) — `docs/package-map.md`
 - [Platform And CPU Audit](platforms.md) — `docs/platforms.md`
 - [Detailed reference](reference.md) — `docs/reference.md`
-- [Source documentation audit](source-documentation-audit.md) — `docs/source-documentation-audit.md`
 - [Verkle Tree Specification Decisions](specification-decisions.md) — `docs/specification-decisions.md`
 - [Storage, Recovery, and Pruning Guide](storage-operations.md) — `docs/storage-operations.md`
 - [Threat Model](threat-model.md) — `docs/threat-model.md`
