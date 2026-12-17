@@ -193,7 +193,7 @@ The commands above were each executed inside this wrapper:
 
 ```console
 (
-  agent_gocache=$(mktemp -d "${TMPDIR:-/tmp}/golib-gocache.XXXXXX")
+  agent_gocache=$(mktemp -d "${TMPDIR:-/tmp}/verkle-gocache.XXXXXX")
   trap 'find "$agent_gocache" -depth -delete' EXIT HUP INT TERM
   export GOCACHE="$agent_gocache"
 
@@ -206,8 +206,8 @@ not contaminate the result:
 
 ```console
 (
-  agent_gocache=$(mktemp -d "${TMPDIR:-/tmp}/golib-gocache.XXXXXX")
-  agent_benchdir=$(mktemp -d "${TMPDIR:-/tmp}/golib-verkle-peaks.XXXXXX")
+  agent_gocache=$(mktemp -d "${TMPDIR:-/tmp}/verkle-gocache.XXXXXX")
+  agent_benchdir=$(mktemp -d "${TMPDIR:-/tmp}/verkle-peaks.XXXXXX")
   trap 'find "$agent_gocache" "$agent_benchdir" -depth -delete' EXIT HUP INT TERM
   export GOCACHE="$agent_gocache"
 

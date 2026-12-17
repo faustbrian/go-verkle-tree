@@ -102,7 +102,7 @@ of this flow and is compiled and run by the Go example test gate.
   operation. Callers own storage implementations, read-view closure, writer
   coordination, durability, publication, and recovery.
 - The repository provides no concrete storage adapter and declares no owned
-  Golib consumer. Applications integrate through the public caller-owned
+  consumer. Applications integrate through the public caller-owned
   storage interfaces and must validate those implementations independently.
 
 ## Guarantees and limitations
@@ -133,22 +133,14 @@ The [specification decision register](docs/specification-decisions.md),
 [profile freeze](specification/profile-freeze.md), and
 [backend audit](docs/backend-audit.md) define the research-profile boundary.
 
-For ecosystem-wide package selection and ownership conventions, see the
-[versioned Golib ecosystem index](https://github.com/faustbrian/go-library-tools/blob/v1.4.0/docs/ecosystem/README.md)
-and its [Domain utilities family](https://github.com/faustbrian/go-library-tools/blob/v1.4.0/docs/ecosystem/design-language.md#package-families-and-selection).
-
 ## Development
 
 Use `GOWORK=off go test ./... -count=1 -timeout=3m` for standalone tests.
-`make check` and `make ci` use bounded public verification; `make check-full`
-retains original full qualification. Profile, commitment, proof, encoding or
+`scripts/check.sh` runs the same checks as CI. Profile, commitment, proof, encoding or
 storage changes require their affected conformance/interoperability evidence.
 See [CONTRIBUTING.md](CONTRIBUTING.md) for focused input checks and active fuzzing.
 Passing these gates does not change the experimental/non-production status or
 the accepted [security limitations](SECURITY.md).
-
-Run `make cohesion` to validate the module's family, ownership, lifecycle,
-documentation, and supported-environment metadata.
 
 ## License
 
@@ -157,8 +149,3 @@ MIT. See [LICENSE](LICENSE).
 ## Documentation navigation
 
 [Complete documentation map](docs/README.md#complete-documentation-map) · [Current source package map](docs/package-map.md)
-
-Use the [versioned ecosystem entry](https://github.com/faustbrian/go-library-tools/blob/v1.4.0/docs/ecosystem/README.md) for package
-selection. The [frozen compatibility cohort](https://github.com/faustbrian/go-library-tools/blob/v1.8.4/docs/ecosystem/compatibility-sets.md)
-is separate from current package releases and unpublished source changes.
-Adopting them does not silently update that cohort.

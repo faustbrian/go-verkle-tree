@@ -4,6 +4,16 @@ All notable changes to `verkle-tree` will be documented in this file.
 
 ## Unreleased
 
+### Changed
+
+- Run CI with this repository's own `scripts/check.sh` and standard
+  tools pinned in `tools/go.mod`: `go vet`, race-enabled tests, glippy,
+  govulncheck, gosec, gitleaks and apidiff. The repository no longer
+  depends on go-library-tools; `.golib.yaml`, `modules.json`,
+  `packages.json`, the Makefiles, the cspell setup, the API text
+  baselines, the selected-assurance workflow, `verification/package.mk`
+  and the `.verification` evidence are removed.
+
 ### Documentation
 
 - Clarify canonical admission versus trusted-root verification, copied and
